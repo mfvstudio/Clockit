@@ -17,17 +17,17 @@ void Clockit::Timers::update()
 {
     const double delta = m_internalClock.tick();
 
-    for (auto iter = m_timers.begin(); iter != m_timers.end(); ++iter) {
+    for (auto iter = m_timers.begin(); iter != m_timers.end();) {
         auto& t = *iter;
         t->aggregate += delta;
         if (t->aggregate >= t->threshold) {
             t->aggregate = 0;
-            std::cout << "triggering Callback" << std::endl;
             t->callback();
             if (t->type == TimerType::ONE_SHOT) {
-                std::cout << "deleting timer" << std::endl;
                 iter = m_timers.erase(iter);
+                continue;
             }
         }
+        ++iter;
     }
 }

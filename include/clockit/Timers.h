@@ -27,6 +27,7 @@ namespace Clockit
         };
         void createTimer(const double thresh, std::function<void()> cb, TimerType tt);
         void update();
+        size_t size() const { return m_timers.size(); }
 
     private:
         std::deque<std::unique_ptr<ITimers>> m_timers;
