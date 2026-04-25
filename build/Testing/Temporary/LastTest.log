@@ -1,0 +1,26 @@
+Start testing: Apr 25 11:02 PDT
+----------------------------------------------------------
+1/1 Testing: Clockit.TestTimers
+1/1 Test: Clockit.TestTimers
+Command: "/Users/mfv/Desktop/dev/MFVAssetGenerator/Clockit/build/tests/Clockit_tests" "--gtest_filter=Clockit.TestTimers" "--gtest_also_run_disabled_tests"
+Directory: /Users/mfv/Desktop/dev/MFVAssetGenerator/Clockit/build/tests
+"Clockit.TestTimers" start time: Apr 25 11:02 PDT
+Output:
+----------------------------------------------------------
+Running main() from /Users/mfv/Desktop/dev/MFVAssetGenerator/Clockit/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Clockit.TestTimers
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Clockit
+[ RUN      ] Clockit.TestTimers
+triggering Callback
+deleting timer
+<end of output>
+Test time =   1.01 sec
+----------------------------------------------------------
+Test Failed.
+"Clockit.TestTimers" end time: Apr 25 11:02 PDT
+"Clockit.TestTimers" time elapsed: 00:00:01
+----------------------------------------------------------
+
+End testing: Apr 25 11:02 PDT
