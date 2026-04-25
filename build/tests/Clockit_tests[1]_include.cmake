@@ -1,5 +1,0 @@
-if(EXISTS "/Users/mfv/Desktop/dev/MFVAssetGenerator/Clockit/build/tests/Clockit_tests[1]_tests.cmake")
-  include("/Users/mfv/Desktop/dev/MFVAssetGenerator/Clockit/build/tests/Clockit_tests[1]_tests.cmake")
-else()
-  add_test(Clockit_tests_NOT_BUILT Clockit_tests_NOT_BUILT)
-endif()

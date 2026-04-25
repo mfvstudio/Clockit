@@ -1,2 +1,0 @@
-/usr/bin/ar qc libClockit.a CMakeFiles/Clockit.dir/src/test.cpp.o CMakeFiles/Clockit.dir/src/Timers.cpp.o
-/usr/bin/ranlib libClockit.a
