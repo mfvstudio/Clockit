@@ -4,7 +4,6 @@ project(Clockit)
 set(CMAKE_CXX_STANDARD 20)
 
 add_library(Clockit STATIC
-        src/test.cpp
         src/Timers.cpp
 )
 
